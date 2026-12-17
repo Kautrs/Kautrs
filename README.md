@@ -23,12 +23,10 @@ Este repositorio centraliza mis **laboratorios interactivos sin dependencias ext
 | **07** | **MAGNETO 1:1** *(WMM2025 + Kvant-Rekt)* | [kautrs.github.io/magneto/](https://kautrs.github.io/magneto/)| • [La Tierra no esta al revés](https://msrcomt.substack.com/p/la-tierra-no-esta-al-reves-la-moneda) | 🟢 Completo |
 | **08** | **SOLAR** *(Radar Tri-Marco UNEX-360)* | [kautrs.github.io/solar/](https://kautrs.github.io/solar/) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **09** | **PLANCK** *(Naturalizado e⁰ · Solver 7D)* | [kautrs.github.io/Planck-naturalizado](https://kautrs.github.io/Planck-naturalizado) | *Próxima entrega en Substack* | 🔵 App en vivo |
-| **10** | **TET-19** *(Sintetizador Isomórfico)* | [kautrs.github.io/TET](https://kautrs.github.io/TET) | • 
-[Escribir como suena y afinar sin parches](https://msrcomt.substack.com/p/escribir-como-suena-y-afinar-sin)
-| 🔵 App en vivo |
-| **11** | **FONETIKA** *(Ortografía de Cero Error)* | [kautrs.github.io/FONETIKA](https://kautrs.github.io/FONETIKA) | • 
-[Escribir como suena y afinar sin parches](https://msrcomt.substack.com/p/escribir-como-suena-y-afinar-sin)
- | 🔵 App en vivo |
+| **10** | **TET-19** *(Sintetizador Isomórfico)* | [kautrs.github.io/TET](https://kautrs.github.io/TET) | • [Escribir como suena y afinar sin parches](https://msrcomt.substack.com/p/escribir-como-suena-y-afinar-sin)
+| 🟢 Completo |
+| **11** | **FONETIKA** *(Ortografía de Cero Error)* | [kautrs.github.io/FONETIKA](https://kautrs.github.io/FONETIKA) | • [Escribir como suena y afinar sin parches](https://msrcomt.substack.com/p/escribir-como-suena-y-afinar-sin)
+ | 🟢 Completo |
 | **12** | **TECLADO TEA** *(Ergonomía Español)* | [kautrs.github.io/Teclado-TEA](https://kautrs.github.io/Teclado-TEA) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **13** | **RADIO** *(Machtatum & Vexilología)* | [https://kautrs.github.io/RUMPTKGEST-RADIO/](https://kautrs.github.io/RUMPTKGEST-RADIO/) | *Archivo de Worldbuilding (1890–1929)* | 🟣 Canon abierto |
 
