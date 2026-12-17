@@ -25,7 +25,7 @@ Este repositorio centraliza mis **laboratorios interactivos sin dependencias ext
 | **09** | **PLANCK** *(Naturalizado e⁰ · Solver 7D)* | [kautrs.github.io/Planck-naturalizado](https://kautrs.github.io/Planck-naturalizado) | • [Medir el universo con el pie de un rey ](https://msrcomt.substack.com/p/medir-el-universo-con-el-pie-de-un)| 🟢 Completo |
 | **10** | **TET-19** *(Sintetizador Isomórfico)* | [kautrs.github.io/TET](https://kautrs.github.io/TET) | • [Escribir como suena y afinar sin parches](https://msrcomt.substack.com/p/escribir-como-suena-y-afinar-sin)| 🟢 Completo |
 | **11** | **FONETIKA** *(Ortografía de Cero Error)* | [kautrs.github.io/FONETIKA](https://kautrs.github.io/FONETIKA) | • [Escribir como suena y afinar sin parches](https://msrcomt.substack.com/p/escribir-como-suena-y-afinar-sin)| 🟢 Completo |
-| **12** | **TECLADO TEA** *(Ergonomía Español)* | [kautrs.github.io/Teclado-TEA](https://kautrs.github.io/Teclado-TEA) | *Próxima entrega en Substack* | 🔵 App en vivo |
+| **12** | **TECLADO TEA** *(Ergonomía Español)* | [kautrs.github.io/Teclado-TEA](https://kautrs.github.io/Teclado-TEA) | • [QWERTY: el freno mecanico](https://msrcomt.substack.com/p/qwerty-el-freno-mecanico-de-1873) | 🟢 Completo |
 | **13** | **RADIO** *(Machtatum & Vexilología)* | [https://kautrs.github.io/RUMPTKGEST-RADIO/](https://kautrs.github.io/RUMPTKGEST-RADIO/) | *Archivo de Worldbuilding (1890–1929)* | 🟣 Canon abierto |
 
 ---
